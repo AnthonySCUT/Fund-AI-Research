@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T06:40:11+08:00",
+  "fetched_at": "2026-12-10T19:29:56+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -15,17 +15,17 @@
       "code": "510300",
       "name": "沪深300ETF",
       "category": "宽基指数",
-      "latest_value": 4.0879998207092285,
-      "total_return": 0.2703542271881647,
-      "annualized_return": 0.030395505628609154,
-      "annualized_volatility": 0.19122344099917246,
+      "latest_value": 4.0929999351501465,
+      "total_return": 0.26757504462687676,
+      "annualized_return": 0.030102701880480698,
+      "annualized_volatility": 0.19118954282669826,
       "max_drawdown": -0.4510074262437961,
-      "calmar_ratio": 0.0673946898873869,
-      "momentum_60d": -0.11782477869877572,
-      "win_rate": 0.4932712215320911,
+      "calmar_ratio": 0.06674546832009018,
+      "momentum_60d": -0.11731726092894912,
+      "win_rate": 0.49301603724780135,
       "current_aum": NaN,
-      "avg_volume": 1585714212.05,
-      "as_of": "2026-12-08",
+      "avg_volume": 1588395044.25,
+      "as_of": "2026-12-10",
       "quality_score": 0.9977,
       "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -37,17 +37,17 @@
       "code": "510500",
       "name": "中证500ETF",
       "category": "宽基指数",
-      "latest_value": 6.532,
-      "total_return": 0.38860544217687076,
-      "annualized_return": 0.04192045686715362,
-      "annualized_volatility": 0.23276740869324203,
+      "latest_value": 6.6,
+      "total_return": 0.4063498828041765,
+      "annualized_return": 0.04357664683943696,
+      "annualized_volatility": 0.23279415174790635,
       "max_drawdown": -0.47314458813934523,
-      "calmar_ratio": 0.08859967527475487,
-      "momentum_60d": -0.16127375449409354,
-      "win_rate": 0.5087719298245614,
+      "calmar_ratio": 0.09210006398002646,
+      "momentum_60d": -0.1522157996146436,
+      "win_rate": 0.5092879256965944,
       "current_aum": NaN,
-      "avg_volume": 6629065.816666666,
-      "as_of": "2026-12-09",
+      "avg_volume": 6685496.983333333,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -59,17 +59,17 @@
       "code": "159915",
       "name": "创业板ETF",
       "category": "成长指数",
-      "latest_value": 2.3499999046325684,
-      "total_return": 0.8402505840975361,
-      "annualized_return": 0.07930365783717841,
-      "annualized_volatility": 0.3141955288371893,
+      "latest_value": 2.3550000190734863,
+      "total_return": 0.845611267108775,
+      "annualized_return": 0.07966821245088651,
+      "annualized_volatility": 0.3141945236501024,
       "max_drawdown": -0.5658465895446377,
-      "calmar_ratio": 0.1401504565062372,
-      "momentum_60d": -0.3116579141768546,
-      "win_rate": 0.4813664596273292,
+      "calmar_ratio": 0.1407947205531434,
+      "momentum_60d": -0.3018084540982727,
+      "win_rate": 0.4816347646145887,
       "current_aum": NaN,
-      "avg_volume": 4100419334.65,
-      "as_of": "2026-12-08",
+      "avg_volume": 4123997256.65,
+      "as_of": "2026-12-10",
       "quality_score": 0.9977,
       "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -81,17 +81,17 @@
       "code": "159949",
       "name": "创业板50ETF",
       "category": "成长指数",
-      "latest_value": 1.021,
-      "total_return": 1.1585623678646932,
-      "annualized_return": 0.10103008291165017,
-      "annualized_volatility": 0.33695559372977496,
+      "latest_value": 1.034,
+      "total_return": 1.190677966101695,
+      "annualized_return": 0.10306594457548224,
+      "annualized_volatility": 0.33698243492630114,
       "max_drawdown": -0.5899053627760252,
-      "calmar_ratio": 0.17126489990905402,
-      "momentum_60d": -0.3542061986084757,
-      "win_rate": 0.4680082559339525,
+      "calmar_ratio": 0.1747160664728763,
+      "momentum_60d": -0.3451551614946168,
+      "win_rate": 0.46852425180598556,
       "current_aum": NaN,
-      "avg_volume": 19730442.2,
-      "as_of": "2026-12-09",
+      "avg_volume": 19957019.916666668,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -106,16 +106,16 @@
       "latest_value": 1.3780880033018599,
       "total_return": 0.3740256019187298,
       "annualized_return": 0.04054572127498912,
-      "annualized_volatility": 0.2296940819499462,
+      "annualized_volatility": 0.22969408194994623,
       "max_drawdown": -0.5795013608028543,
       "calmar_ratio": 0.06996656784173234,
       "momentum_60d": -0.12269154069940003,
       "win_rate": 0.5071907957813998,
-      "current_aum": 124795634.57435337,
+      "current_aum": 124795634.57435343,
       "avg_volume": 1985324.6532550033,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
+      "source": "演示数据（双源校验异常回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "none",
       "missing_policy": "none",
@@ -125,39 +125,39 @@
       "code": "512100",
       "name": "中证1000ETF",
       "category": "小盘指数",
-      "latest_value": 2.515000104904175,
-      "total_return": 0.6271788424754736,
-      "annualized_return": 0.06281230490141598,
-      "annualized_volatility": 0.2557228360429665,
-      "max_drawdown": -0.4582253453508478,
-      "calmar_ratio": 0.1370773256842061,
-      "momentum_60d": -0.1879237328421567,
-      "win_rate": 0.5175983436853002,
-      "current_aum": NaN,
-      "avg_volume": 1879685148.4166667,
-      "as_of": "2026-12-08",
-      "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
-      "price_basis": "split_adjusted_close",
+      "latest_value": 1.9343623042400446,
+      "total_return": 0.9087000687443898,
+      "annualized_return": 0.08421708582532994,
+      "annualized_volatility": 0.1972459080442184,
+      "max_drawdown": -0.34186772206998084,
+      "calmar_ratio": 0.24634406932424752,
+      "momentum_60d": 0.06492100672773637,
+      "win_rate": 0.5143815915627996,
+      "current_aum": 143063096.68561113,
+      "avg_volume": 1769935.0613482571,
+      "as_of": "2026-12-10",
+      "quality_score": 1.0,
+      "source": "演示数据（双源校验异常回退）｜演示口径",
+      "price_basis": "demo",
       "corporate_action_status": "none",
-      "missing_policy": "gap_excluded",
-      "source_check_status": "source_unverified"
+      "missing_policy": "none",
+      "source_check_status": "fallback_demo"
     },
     {
       "code": "588000",
       "name": "科创50ETF",
       "category": "科技成长",
-      "latest_value": 1.463,
-      "total_return": -0.0013651877133106227,
-      "annualized_return": -0.00022534745433555603,
-      "annualized_volatility": 0.3368299426733161,
+      "latest_value": 1.47,
+      "total_return": 0.0034129692832762792,
+      "annualized_return": 0.0005619928823215048,
+      "annualized_volatility": 0.33672080601263804,
       "max_drawdown": -0.5964071856287425,
-      "calmar_ratio": -0.0003778416152011833,
-      "momentum_60d": -0.12968471148126115,
-      "win_rate": 0.477906186267845,
+      "calmar_ratio": 0.0009422973026876637,
+      "momentum_60d": -0.12028725314183131,
+      "win_rate": 0.4782608695652174,
       "current_aum": NaN,
-      "avg_volume": 71775832.16666667,
-      "as_of": "2026-12-09",
+      "avg_volume": 72973197.13333334,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -169,23 +169,23 @@
       "code": "512880",
       "name": "证券ETF",
       "category": "行业指数",
-      "latest_value": 0.9700000286102295,
-      "total_return": 0.2696335476786058,
-      "annualized_return": 0.030322343687095632,
-      "annualized_volatility": 0.2932241245496879,
+      "latest_value": 0.9729999899864197,
+      "total_return": 0.27023501894392865,
+      "annualized_return": 0.030372844634228624,
+      "annualized_volatility": 0.29316214909950306,
       "max_drawdown": -0.4499999868519168,
-      "calmar_ratio": 0.06738298794011725,
-      "momentum_60d": -0.11090736629300946,
-      "win_rate": 0.45962732919254656,
+      "calmar_ratio": 0.06749521227035843,
+      "momentum_60d": -0.10322584720995343,
+      "win_rate": 0.4593895499224004,
       "current_aum": NaN,
-      "avg_volume": 1328556767.1333334,
-      "as_of": "2026-12-08",
+      "avg_volume": 1315327555.1333334,
+      "as_of": "2026-12-10",
       "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "source_unverified"
+      "source_check_status": "verified"
     },
     {
       "code": "512480",
@@ -194,16 +194,16 @@
       "latest_value": 1.40504246526838,
       "total_return": 0.38495891597840926,
       "annualized_return": 0.04157781387480841,
-      "annualized_volatility": 0.1953503036508043,
+      "annualized_volatility": 0.19535030365080427,
       "max_drawdown": -0.36659896594872965,
       "calmar_ratio": 0.11341497859168331,
       "momentum_60d": -0.028419537125604633,
       "win_rate": 0.5033557046979866,
-      "current_aum": 118233757.21958344,
+      "current_aum": 118233757.21958348,
       "avg_volume": 1944587.9571946883,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
+      "source": "演示数据（双源校验异常回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "split_adjusted",
       "missing_policy": "none",
@@ -213,19 +213,19 @@
       "code": "516160",
       "name": "新能源ETF",
       "category": "行业指数",
-      "latest_value": 0.7516158560170549,
-      "total_return": -0.2466897401376703,
+      "latest_value": 0.751615856017055,
+      "total_return": -0.2466897401376702,
       "annualized_return": -0.03481358130641188,
-      "annualized_volatility": 0.2036944095962673,
-      "max_drawdown": -0.49075242896929516,
-      "calmar_ratio": -0.07093919306630687,
-      "momentum_60d": -0.10867697189084125,
+      "annualized_volatility": 0.20369440959626733,
+      "max_drawdown": -0.4907524289692953,
+      "calmar_ratio": -0.07093919306630686,
+      "momentum_60d": -0.10867697189084113,
       "win_rate": 0.5004793863854267,
-      "current_aum": 55530655.062009186,
+      "current_aum": 55530655.06200919,
       "avg_volume": 1995723.1122112279,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
+      "source": "演示数据（双源校验异常回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "none",
       "missing_policy": "none",
@@ -235,105 +235,105 @@
       "code": "515050",
       "name": "5GETF",
       "category": "行业指数",
-      "latest_value": 1.675997563071461,
-      "total_return": 0.6976326256668433,
-      "annualized_return": 0.06844000950990448,
-      "annualized_volatility": 0.1925336656175376,
-      "max_drawdown": -0.519421125002882,
-      "calmar_ratio": 0.13176208324127123,
-      "momentum_60d": -0.03705976236203534,
-      "win_rate": 0.5162991371045063,
-      "current_aum": 137457914.22839242,
-      "avg_volume": 1897965.5756391706,
-      "as_of": "2026-12-09",
+      "latest_value": 0.633,
+      "total_return": 0.9338085539714869,
+      "annualized_return": 0.09660629857090974,
+      "annualized_volatility": 0.3714590067688652,
+      "max_drawdown": -0.5997220291869354,
+      "calmar_ratio": 0.16108512589054358,
+      "momentum_60d": -0.39828897338403046,
+      "win_rate": 0.49942396313364057,
+      "current_aum": NaN,
+      "avg_volume": 10473408.133333333,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
-      "price_basis": "demo",
+      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "price_basis": "split_adjusted_close",
       "corporate_action_status": "split_adjusted",
       "missing_policy": "none",
-      "source_check_status": "fallback_demo"
+      "source_check_status": "switched"
     },
     {
       "code": "512010",
       "name": "医药ETF",
       "category": "行业指数",
-      "latest_value": 0.3930000066757202,
-      "total_return": 0.06431958614279587,
-      "annualized_return": 0.007830470802005385,
-      "annualized_volatility": 0.26298627617322934,
-      "max_drawdown": -0.6550561616402983,
-      "calmar_ratio": 0.011953892292833999,
-      "momentum_60d": 0.03968258160652649,
-      "win_rate": 0.46221532091097306,
-      "current_aum": NaN,
-      "avg_volume": 917795004.3666667,
-      "as_of": "2026-12-08",
-      "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
-      "price_basis": "split_adjusted_close",
-      "corporate_action_status": "none",
-      "missing_policy": "gap_excluded",
-      "source_check_status": "source_unverified"
-    },
-    {
-      "code": "159919",
-      "name": "沪深300ETF（深市）",
-      "category": "宽基指数",
-      "latest_value": 4.269999980926514,
-      "total_return": 0.3538707603939042,
-      "annualized_return": 0.03863763371979956,
-      "annualized_volatility": 0.1967152478642938,
-      "max_drawdown": -0.42797998550651917,
-      "calmar_ratio": 0.09027906684484668,
-      "momentum_60d": -0.1183150860822525,
-      "win_rate": 0.4937888198757764,
-      "current_aum": NaN,
-      "avg_volume": 452852862.3833333,
-      "as_of": "2026-12-08",
-      "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
-      "price_basis": "split_adjusted_close",
-      "corporate_action_status": "none",
-      "missing_policy": "gap_excluded",
-      "source_check_status": "source_unverified"
-    },
-    {
-      "code": "512660",
-      "name": "军工ETF",
-      "category": "行业指数",
-      "latest_value": 1.40504246526838,
-      "total_return": 0.38495891597840926,
-      "annualized_return": 0.04157781387480841,
-      "annualized_volatility": 0.1953503036508043,
-      "max_drawdown": -0.36659896594872965,
-      "calmar_ratio": 0.11341497859168331,
-      "momentum_60d": -0.028419537125604633,
-      "win_rate": 0.5033557046979866,
-      "current_aum": 118233757.21958344,
-      "avg_volume": 1944587.9571946883,
-      "as_of": "2026-12-09",
+      "latest_value": 1.9343623042400446,
+      "total_return": 0.9087000687443898,
+      "annualized_return": 0.08421708582532994,
+      "annualized_volatility": 0.1972459080442184,
+      "max_drawdown": -0.34186772206998084,
+      "calmar_ratio": 0.24634406932424752,
+      "momentum_60d": 0.06492100672773637,
+      "win_rate": 0.5143815915627996,
+      "current_aum": 143063096.68561113,
+      "avg_volume": 1769935.0613482571,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
+      "source": "演示数据（双源校验异常回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "none",
       "missing_policy": "none",
       "source_check_status": "fallback_demo"
     },
     {
+      "code": "159919",
+      "name": "沪深300ETF（深市）",
+      "category": "宽基指数",
+      "latest_value": 4.278,
+      "total_return": 0.2167235494880544,
+      "annualized_return": 0.02484050798249826,
+      "annualized_volatility": 0.19041941667611584,
+      "max_drawdown": -0.42797998964981887,
+      "calmar_ratio": 0.058041283665676104,
+      "momentum_60d": -0.11666322527359085,
+      "win_rate": 0.49535123966942146,
+      "current_aum": NaN,
+      "avg_volume": 4531297.033333333,
+      "as_of": "2026-12-10",
+      "quality_score": 0.9992,
+      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "price_basis": "split_adjusted_close",
+      "corporate_action_status": "none",
+      "missing_policy": "gap_excluded",
+      "source_check_status": "switched"
+    },
+    {
+      "code": "512660",
+      "name": "军工ETF",
+      "category": "行业指数",
+      "latest_value": 0.97,
+      "total_return": 0.49922720247295205,
+      "annualized_return": 0.05195821346125862,
+      "annualized_volatility": 0.3115069070851176,
+      "max_drawdown": -0.5094850948509485,
+      "calmar_ratio": 0.10198181259151293,
+      "momentum_60d": -0.17796610169491522,
+      "win_rate": 0.4840041279669763,
+      "current_aum": NaN,
+      "avg_volume": 2980457.2333333334,
+      "as_of": "2026-12-10",
+      "quality_score": 1.0,
+      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "price_basis": "split_adjusted_close",
+      "corporate_action_status": "none",
+      "missing_policy": "none",
+      "source_check_status": "switched"
+    },
+    {
       "code": "515790",
       "name": "光伏ETF",
       "category": "行业指数",
-      "latest_value": 0.647,
-      "total_return": -0.3724539282250242,
-      "annualized_return": -0.07503045422656596,
-      "annualized_volatility": 0.34752331911003836,
+      "latest_value": 0.652,
+      "total_return": -0.36760426770126087,
+      "annualized_return": -0.07380519787637929,
+      "annualized_volatility": 0.34741857052566505,
       "max_drawdown": -0.6743819042609154,
-      "calmar_ratio": -0.11125810724235716,
-      "momentum_60d": -0.21001221001220993,
-      "win_rate": 0.4637180373185902,
+      "calmar_ratio": -0.10944124895709596,
+      "momentum_60d": -0.20195838433292523,
+      "win_rate": 0.46408839779005523,
       "current_aum": NaN,
-      "avg_volume": 2503018.966666667,
-      "as_of": "2026-12-09",
+      "avg_volume": 2516190.9166666665,
+      "as_of": "2026-12-10",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
@@ -345,9 +345,9 @@
   "quality": [
     {
       "code": "510300",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 1936,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 3,
       "invalid_values": 0,
@@ -358,8 +358,8 @@
     {
       "code": "510500",
       "rows": 1939,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -369,9 +369,9 @@
     },
     {
       "code": "159915",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 1936,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 3,
       "invalid_values": 0,
@@ -382,8 +382,8 @@
     {
       "code": "159949",
       "rows": 1939,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -394,8 +394,8 @@
     {
       "code": "513100",
       "rows": 2087,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -405,21 +405,21 @@
     },
     {
       "code": "512100",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 2087,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
-      "missing_dates": 3,
+      "missing_dates": 0,
       "invalid_values": 0,
-      "quality_score": 0.9977,
+      "quality_score": 1.0,
       "status": "通过",
-      "warnings": "交易日序列缺失 3 天；已按共同交易日核对，停牌需人工确认"
+      "warnings": "无"
     },
     {
       "code": "588000",
-      "rows": 1472,
+      "rows": 1473,
       "start_date": "2020-11-16",
-      "end_date": "2026-12-09",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -429,9 +429,9 @@
     },
     {
       "code": "512880",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 1936,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 3,
       "invalid_values": 0,
@@ -442,8 +442,8 @@
     {
       "code": "512480",
       "rows": 2087,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -454,8 +454,8 @@
     {
       "code": "516160",
       "rows": 2087,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -465,9 +465,9 @@
     },
     {
       "code": "515050",
-      "rows": 2087,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "rows": 1737,
+      "start_date": "2019-10-16",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -477,33 +477,33 @@
     },
     {
       "code": "512010",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 2087,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
-      "missing_dates": 3,
+      "missing_dates": 0,
       "invalid_values": 0,
-      "quality_score": 0.9977,
+      "quality_score": 1.0,
       "status": "通过",
-      "warnings": "交易日序列缺失 3 天；已按共同交易日核对，停牌需人工确认"
+      "warnings": "无"
     },
     {
       "code": "159919",
-      "rows": 1935,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-08",
+      "rows": 1938,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
-      "missing_dates": 3,
+      "missing_dates": 1,
       "invalid_values": 0,
-      "quality_score": 0.9977,
+      "quality_score": 0.9992,
       "status": "通过",
-      "warnings": "交易日序列缺失 3 天；已按共同交易日核对，停牌需人工确认"
+      "warnings": "交易日序列缺失 1 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "512660",
-      "rows": 2087,
-      "start_date": "2018-12-11",
-      "end_date": "2026-12-09",
+      "rows": 1939,
+      "start_date": "2018-12-12",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -513,9 +513,9 @@
     },
     {
       "code": "515790",
-      "rows": 1448,
+      "rows": 1449,
       "start_date": "2020-12-18",
-      "end_date": "2026-12-09",
+      "end_date": "2026-12-10",
       "duplicate_rows": 0,
       "missing_dates": 0,
       "invalid_values": 0,
@@ -525,6 +525,16 @@
     }
   ],
   "events": [
+    {
+      "code": "510300",
+      "title": "华泰柏瑞基金产品风险等级-20261210",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-10 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/510300,AN202612101832536698.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
     {
       "code": "510300",
       "title": "华泰柏瑞基金管理有限公司关于提醒投资者防范不法分子假冒公司名义从事非法活动的公告",
@@ -631,16 +641,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-11-16 00:00",
       "url": "https://fund.eastmoney.com/gonggao/510300,AN202611161831741527.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "510300",
-      "title": "华泰柏瑞基金产品风险等级-20261112",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-12 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/510300,AN202611121831636945.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1009,6 +1009,26 @@
       "code": "513100",
       "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-11 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612101832585643.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-10 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612101832558737.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-10 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612091832530998.html",
       "source": "eastmoney_fund_disclosure",
@@ -1101,26 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-03 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612031832339850.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-03 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612031832331610.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司调整旗下股票估值方法的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-03 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612031832322707.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1367,6 +1367,16 @@
     },
     {
       "code": "512880",
+      "title": "关于光大证券股份有限公司为国泰中证全指证券公司交易型开放式指数证券投资基金提供主做市服务的公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-10 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/512880,AN202612101832582377.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "交易与做市",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "512880",
       "title": "国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-03 00:00",
@@ -1471,16 +1481,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-10-26 00:00",
       "url": "https://fund.eastmoney.com/gonggao/512880,AN202610271831029983.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "512880",
-      "title": "国泰基金管理有限公司关于直销系统升级维护暂停网上交易系统服务的通知",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-10-21 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/512880,AN202610211830758006.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -2207,6 +2207,16 @@
     },
     {
       "code": "515790",
+      "title": "华泰柏瑞基金产品风险等级-20261210",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-10 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/515790,AN202612101832536698.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "515790",
       "title": "华泰柏瑞基金管理有限公司关于提醒投资者防范不法分子假冒公司名义从事非法活动的公告",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-08 00:00",
@@ -2314,42 +2324,32 @@
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "515790",
-      "title": "华泰柏瑞基金产品风险等级-20261112",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-12 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/515790,AN202611121831636945.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
     }
   ],
   "recommendations": [
     {
       "role": "核心仓",
-      "code": "512480",
-      "name": "半导体ETF",
+      "code": "512100",
+      "name": "中证1000ETF",
       "target_weight": 60.0,
       "action": "等待验证",
-      "net_return_range": "-4.3% / +0.1% / +4.5%",
-      "max_drawdown": -0.36659896594872965,
-      "reason": "核心仓候选得分 0.88；年化历史收益 +4.2%，60日动量 -2.8%，最大回撤 -36.7%。",
-      "evidence": "历史区间 2026-12-09 截止；数据质量 100%；净收益情景按 20 个交易日、手续费/滑点参数计算",
-      "risk_flags": "历史最大回撤 -36.7% 超过用户阈值"
+      "net_return_range": "-4.0% / +0.5% / +4.9%",
+      "max_drawdown": -0.34186772206998084,
+      "reason": "核心仓候选得分 0.96；年化历史收益 +8.4%，60日动量 +6.5%，最大回撤 -34.2%。",
+      "evidence": "历史区间 2026-12-10 截止；数据质量 100%；净收益情景按 20 个交易日、手续费/滑点参数计算",
+      "risk_flags": "历史最大回撤 -34.2% 超过用户阈值"
     },
     {
       "role": "战术仓",
-      "code": "512660",
-      "name": "军工ETF",
+      "code": "512010",
+      "name": "医药ETF",
       "target_weight": 35.0,
       "action": "不碰",
-      "net_return_range": "-4.3% / +0.1% / +4.5%",
-      "max_drawdown": -0.36659896594872965,
-      "reason": "战术仓候选得分 0.85；年化历史收益 +4.2%，60日动量 -2.8%，最大回撤 -36.7%。",
-      "evidence": "历史区间 2026-12-09 截止；数据质量 100%；净收益情景按 20 个交易日、手续费/滑点参数计算",
-      "risk_flags": "历史最大回撤 -36.7% 超过用户阈值"
+      "net_return_range": "-4.0% / +0.5% / +4.9%",
+      "max_drawdown": -0.34186772206998084,
+      "reason": "战术仓候选得分 0.97；年化历史收益 +8.4%，60日动量 +6.5%，最大回撤 -34.2%。",
+      "evidence": "历史区间 2026-12-10 截止；数据质量 100%；净收益情景按 20 个交易日、手续费/滑点参数计算",
+      "risk_flags": "历史最大回撤 -34.2% 超过用户阈值"
     }
   ],
   "research_cards": [
@@ -2357,8 +2357,8 @@
       "code": "510300",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-08，最新值 4.0880；样本质量 100%。",
-        "历史累计收益 +27.0%，年化历史收益 +3.0%。",
+        "截至 2026-12-10，最新值 4.0930；样本质量 100%。",
+        "历史累计收益 +26.8%，年化历史收益 +3.0%。",
         "年化波动 19.1%，历史最大回撤 -45.1%。"
       ],
       "positive_evidence": [
@@ -2382,8 +2382,8 @@
       "code": "510500",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 6.5320；样本质量 100%。",
-        "历史累计收益 +38.9%，年化历史收益 +4.2%。",
+        "截至 2026-12-10，最新值 6.6000；样本质量 100%。",
+        "历史累计收益 +40.6%，年化历史收益 +4.4%。",
         "年化波动 23.3%，历史最大回撤 -47.3%。"
       ],
       "positive_evidence": [
@@ -2401,14 +2401,14 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.2%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.4%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "159915",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-08，最新值 2.3500；样本质量 100%。",
-        "历史累计收益 +84.0%，年化历史收益 +7.9%。",
+        "截至 2026-12-10，最新值 2.3550；样本质量 100%。",
+        "历史累计收益 +84.6%，年化历史收益 +8.0%。",
         "年化波动 31.4%，历史最大回撤 -56.6%。"
       ],
       "positive_evidence": [
@@ -2427,14 +2427,14 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +7.9%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +8.0%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "159949",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.0210；样本质量 100%。",
-        "历史累计收益 +115.9%，年化历史收益 +10.1%。",
+        "截至 2026-12-10，最新值 1.0340；样本质量 100%。",
+        "历史累计收益 +119.1%，年化历史收益 +10.3%。",
         "年化波动 33.7%，历史最大回撤 -59.0%。"
       ],
       "positive_evidence": [
@@ -2453,13 +2453,13 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +10.1%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +10.3%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "513100",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.3781；样本质量 100%。",
+        "截至 2026-12-10，最新值 1.3781；样本质量 100%。",
         "历史累计收益 +37.4%，年化历史收益 +4.1%。",
         "年化波动 23.0%，历史最大回撤 -58.0%。"
       ],
@@ -2482,19 +2482,18 @@
     },
     {
       "code": "512100",
-      "status": "红灯",
+      "status": "黄灯",
       "facts": [
-        "截至 2026-12-08，最新值 2.5150；样本质量 100%。",
-        "历史累计收益 +62.7%，年化历史收益 +6.3%。",
-        "年化波动 25.6%，历史最大回撤 -45.8%。"
+        "截至 2026-12-10，最新值 1.9344；样本质量 100%。",
+        "历史累计收益 +90.9%，年化历史收益 +8.4%。",
+        "年化波动 19.7%，历史最大回撤 -34.2%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -45.8%，应与用户回撤阈值核对。",
-        "年化波动达到 25.6%，战术仓需控制仓位和交易频率。"
+        "历史最大回撤达到 -34.2%，应与用户回撤阈值核对。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2502,20 +2501,21 @@
         "将实际账户费用、滑点和持有期成本替换为当前参数后再复核。",
         "已抓取 12 条事件线索；逐条回到原始公告核验，不把新闻摘要当事实。"
       ],
-      "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
+      "conclusion": "等待验证：存在回撤、波动或数据口径风险，暂不因故事买入。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +6.3%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +8.4%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "588000",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.4630；样本质量 100%。",
-        "历史累计收益 -0.1%，年化历史收益 -0.0%。",
+        "截至 2026-12-10，最新值 1.4700；样本质量 100%。",
+        "历史累计收益 +0.3%，年化历史收益 +0.1%。",
         "年化波动 33.7%，历史最大回撤 -59.6%。"
       ],
       "positive_evidence": [
-        "行情字段完整度较高，暂未发现影响计算的质量问题。"
+        "行情字段完整度较高，暂未发现影响计算的质量问题。",
+        "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
         "历史最大回撤达到 -59.6%，应与用户回撤阈值核对。",
@@ -2529,13 +2529,13 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 -0.0%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +0.1%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "512880",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-08，最新值 0.9700；样本质量 100%。",
+        "截至 2026-12-10，最新值 0.9730；样本质量 100%。",
         "历史累计收益 +27.0%，年化历史收益 +3.0%。",
         "年化波动 29.3%，历史最大回撤 -45.0%。"
       ],
@@ -2561,7 +2561,7 @@
       "code": "512480",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.4050；样本质量 100%。",
+        "截至 2026-12-10，最新值 1.4050；样本质量 100%。",
         "历史累计收益 +38.5%，年化历史收益 +4.2%。",
         "年化波动 19.5%，历史最大回撤 -36.7%。"
       ],
@@ -2586,7 +2586,7 @@
       "code": "516160",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 0.7516；样本质量 100%。",
+        "截至 2026-12-10，最新值 0.7516；样本质量 100%。",
         "历史累计收益 -24.7%，年化历史收益 -3.5%。",
         "年化波动 20.4%，历史最大回撤 -49.1%。"
       ],
@@ -2610,16 +2610,17 @@
       "code": "515050",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.6760；样本质量 100%。",
-        "历史累计收益 +69.8%，年化历史收益 +6.8%。",
-        "年化波动 19.3%，历史最大回撤 -51.9%。"
+        "截至 2026-12-10，最新值 0.6330；样本质量 100%。",
+        "历史累计收益 +93.4%，年化历史收益 +9.7%。",
+        "年化波动 37.1%，历史最大回撤 -60.0%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -51.9%，应与用户回撤阈值核对。"
+        "历史最大回撤达到 -60.0%，应与用户回撤阈值核对。",
+        "年化波动达到 37.1%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2629,23 +2630,22 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +6.8%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +9.7%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "512010",
-      "status": "红灯",
+      "status": "黄灯",
       "facts": [
-        "截至 2026-12-08，最新值 0.3930；样本质量 100%。",
-        "历史累计收益 +6.4%，年化历史收益 +0.8%。",
-        "年化波动 26.3%，历史最大回撤 -65.5%。"
+        "截至 2026-12-10，最新值 1.9344；样本质量 100%。",
+        "历史累计收益 +90.9%，年化历史收益 +8.4%。",
+        "年化波动 19.7%，历史最大回撤 -34.2%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -65.5%，应与用户回撤阈值核对。",
-        "年化波动达到 26.3%，战术仓需控制仓位和交易频率。"
+        "历史最大回撤达到 -34.2%，应与用户回撤阈值核对。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2653,17 +2653,17 @@
         "将实际账户费用、滑点和持有期成本替换为当前参数后再复核。",
         "已抓取 12 条事件线索；逐条回到原始公告核验，不把新闻摘要当事实。"
       ],
-      "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
+      "conclusion": "等待验证：存在回撤、波动或数据口径风险，暂不因故事买入。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +0.8%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +8.4%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "159919",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-08，最新值 4.2700；样本质量 100%。",
-        "历史累计收益 +35.4%，年化历史收益 +3.9%。",
-        "年化波动 19.7%，历史最大回撤 -42.8%。"
+        "截至 2026-12-10，最新值 4.2780；样本质量 100%。",
+        "历史累计收益 +21.7%，年化历史收益 +2.5%。",
+        "年化波动 19.0%，历史最大回撤 -42.8%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
@@ -2680,22 +2680,23 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +3.9%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +2.5%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "512660",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 1.4050；样本质量 100%。",
-        "历史累计收益 +38.5%，年化历史收益 +4.2%。",
-        "年化波动 19.5%，历史最大回撤 -36.7%。"
+        "截至 2026-12-10，最新值 0.9700；样本质量 100%。",
+        "历史累计收益 +49.9%，年化历史收益 +5.2%。",
+        "年化波动 31.2%，历史最大回撤 -50.9%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -36.7%，应与用户回撤阈值核对。"
+        "历史最大回撤达到 -50.9%，应与用户回撤阈值核对。",
+        "年化波动达到 31.2%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2705,22 +2706,22 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.2%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +5.2%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "515790",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-09，最新值 0.6470；样本质量 100%。",
-        "历史累计收益 -37.2%，年化历史收益 -7.5%。",
-        "年化波动 34.8%，历史最大回撤 -67.4%。"
+        "截至 2026-12-10，最新值 0.6520；样本质量 100%。",
+        "历史累计收益 -36.8%，年化历史收益 -7.4%。",
+        "年化波动 34.7%，历史最大回撤 -67.4%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。"
       ],
       "risk_signals": [
         "历史最大回撤达到 -67.4%，应与用户回撤阈值核对。",
-        "年化波动达到 34.8%，战术仓需控制仓位和交易频率。"
+        "年化波动达到 34.7%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2730,7 +2731,7 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 -7.5%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 -7.4%，仅作压力测试比较，不能外推未来。"
     }
   ]
 }
